@@ -80,7 +80,7 @@ A classroom management application built using Flutter.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/varunnalla-devs
-- LinkedIn: *(Add your LinkedIn profile link here)*
+- LinkedIn: www.linkedin.com/in/varunnalla-dev
 
 ---
 
